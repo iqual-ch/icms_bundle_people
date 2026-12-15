@@ -1,2 +1,2 @@
 label: 'Team strukturiert'
-description: 'The <em>Team structured</em> is a set of functionalities and data structures that allows you to capture topic contributions, which can be supplemented based on structured data.'
+description: Zeigt eine automatisch aktualisierte Liste von Personen, die als eigene Profile gepflegt werden – als filterbare Übersicht oder eingeschränkt auf gewählte Themen bzw. die Themen der aktuellen Seite. Sortiert nach Standardreihenfolge, alphabetisch nach Nachname oder nach Gewichtung, als Raster oder Slider. Anders als beim Team-Layout wird jede Person nur einmal erfasst und kann auf vielen Seiten erscheinen.

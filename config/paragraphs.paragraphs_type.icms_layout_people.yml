@@ -7,7 +7,7 @@ id: icms_layout_people
 label: 'Team structured'
 icon_uuid: null
 icon_default: null
-description: 'The <em>Team structured</em> is a set of functionalities and data structures that allows you to capture topic contributions, which can be supplemented based on structured data.'
+description: Shows an automatically updated list of people maintained as separate profiles, either as a filterable overview or limited to chosen topics or the topics of the current page. Sorted by default order, alphabetically by last name, or by weight, as a grid or slider. Unlike the Team layout, each person is maintained once and can appear on many pages.
 behavior_plugins:
   paragraphs_blokkli_data:
     enabled: true
